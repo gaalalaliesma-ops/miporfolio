@@ -17,12 +17,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Para que se vea bien en el móvil -->
   <title>Natación adaptada: el agua es de todos</title> <!-- Texto de la pestaña del navegador -->
   <meta name="description" content="Qué es la natación adaptada, sus estilos, clases deportivas, organización y cómo empezar a practicarla.">
-  <link rel="stylesheet" href="css/styles(1).css"> <!-- Aquí se conecta el archivo de diseño (CSS) -->
-
+  <link rel="stylesheet" href="styles.css"> <!-- Aquí se conecta el archivo de diseño (CSS) -->
+  <!-- Canales de noticias: el navegador o el lector RSS los detecta aquí -->
+  <link rel="alternate" type="application/rss+xml" title="Natación adaptada (RSS)" href="sindicacion/rss.xml">
+  <link rel="alternate" type="application/atom+xml" title="Natación adaptada (Atom)" href="sindicacion/atom.xml">
 </head>
 
 <body>
-  
   <!-- El <body> guarda TODO lo que se ve en la página -->
 
   <!-- ========== CABECERA ========== -->
@@ -42,7 +43,6 @@
       </nav>
     </div>
   </header>
-  
 
   <main class="contenedor">
 
@@ -52,8 +52,8 @@
       <h1>Natación adaptada: el agua es de todos</h1> <!-- h1 = título principal (solo uno por página) -->
       <p class="lead">La natación adaptada permite que personas con discapacidad física, visual o intelectual entrenen y compitan en igualdad de condiciones. Aquí encontrarás lo básico para entenderla.</p>
       <a class="boton" href="#que-es">Empezar a leer</a>
-      <a class="boton boton-canal" href="rss.xml">Suscribirse por RSS</a>
-      <a class="boton boton-canal" href="atom.xml">Suscribirse por Atom</a>
+      <a class="boton boton-canal" href="sindicacion/rss.xml">Suscribirse por RSS</a>
+      <a class="boton boton-canal" href="sindicacion/atom.xml">Suscribirse por Atom</a>
     </section>
 
     <!-- ========== QUÉ ES ========== -->
@@ -193,7 +193,6 @@
         <li><strong>Compite y mide tus marcas.</strong> Empieza en competiciones locales y compara tus tiempos con los de tu clase en el ranking oficial.</li>
       </ol>
     </section>
-    
 
     <!-- ========== GLOSARIO ========== -->
     <section id="glosario">
@@ -217,9 +216,8 @@
     <div class="contenedor">
       <p><strong>Natación adaptada</strong> · Proyecto de clase · Sitio no oficial</p>
       <p>Información basada en las webs oficiales de World Para Swimming y del Comité Paralímpico Internacional.</p>
+      <p>Suscríbete: <a href="sindicacion/rss.xml">RSS</a> · <a href="sindicacion/atom.xml">Atom</a></p>
       <p><a href="#inicio-pagina">Volver arriba ↑</a></p>
-        <link rel="stylesheet" href="sindicacion/atom.xml">
-  <link rel="stylesheet" href="sindicacion/rss.xml">
     </div>
   </footer>
 
