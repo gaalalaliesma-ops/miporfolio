@@ -8,7 +8,7 @@
   b) Estructura del documento: <html>, <head>, <body>, <header>, <nav>, <main>, <section>, <footer>.
   c) Etiquetas y atributos: títulos, párrafos, listas, tablas, enlaces, imagen (href, src, alt, class, id, lang).
   f) Herramientas: creado con un editor de texto y probado en el navegador.
-  g) y h) Hojas de estilo: todo el diseño está en el archivo styles.css, enlazado en el <head>.
+  g) y h) Hojas de estilo: el diseño está en css/styles.css (claro) y css/styles-oscuro.css (oscuro).
 -->
 <html lang="es"> <!-- lang="es": la página está en español -->
 <head>
@@ -17,7 +17,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Para que se vea bien en el móvil -->
   <title>Natación adaptada: el agua es de todos</title> <!-- Texto de la pestaña del navegador -->
   <meta name="description" content="Qué es la natación adaptada, sus estilos, clases deportivas, organización y cómo empezar a practicarla.">
-  <link rel="stylesheet" href="styles.css" id="hoja-estilo"> <!-- Aquí se conecta el archivo de diseño (CSS) -->
+  <link rel="stylesheet" href="css/styles.css" id="hoja-estilo"> <!-- Aquí se conecta el archivo de diseño (CSS) -->
   <!-- Canales de noticias: el navegador o el lector RSS los detecta aquí -->
   <link rel="alternate" type="application/rss+xml" title="Natación adaptada (RSS)" href="sindicacion/rss.xml">
   <link rel="alternate" type="application/atom+xml" title="Natación adaptada (Atom)" href="sindicacion/atom.xml">
@@ -233,7 +233,7 @@
 
     function ponerEstilo(valor) {
       oscuro = valor;
-      hoja.setAttribute('href', oscuro ? 'styles-oscuro.css' : 'styles.css');  // cambia de archivo CSS
+      hoja.setAttribute('href', oscuro ? 'css/styles-oscuro.css' : 'css/styles.css');  // cambia de archivo CSS
       boton.textContent = oscuro ? 'Estilo claro' : 'Estilo oscuro';
     }
 
