@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!--
+  CANAL ATOM 1.0 de la web "Natación adaptada"
+  Cambia https://example.com/natacion-adaptada/ por la dirección real de tu web.
+-->
+<feed xmlns="http://www.w3.org/2005/Atom" xml:lang="es">
+  <!-- Datos generales del canal -->
+  <title>Natación adaptada: el agua es de todos</title>
+  <subtitle>Qué es la natación adaptada, sus estilos, clases deportivas, organización y cómo empezar a practicarla.</subtitle>
+  <id>https://example.com/natacion-adaptada/</id> <!-- identificador único -->
+  <link href="https://example.com/natacion-adaptada/" rel="alternate" type="text/html"/>
+  <link href="https://example.com/natacion-adaptada/atom.xml" rel="self" type="application/atom+xml"/>
+  <updated>2026-12-04T08:45:00+01:00</updated>
+  <author>
+    <name>Proyecto de clase: Natación adaptada</name>
+  </author>
+
+  <!-- Cada entry es una noticia o apartado -->
+  <entry>
+    <title>¿Qué es la natación adaptada?</title>
+    <link href="https://example.com/natacion-adaptada/index.html#que-es"/>
+    <id>https://example.com/natacion-adaptada/index.html#que-es</id>
+    <updated>2026-12-04T08:45:00+01:00</updated>
+    <summary>La natación que se adapta a cada persona: ocio, terapia o competición, y sus beneficios.</summary>
+  </entry>
+
+  <entry>
+    <title>Estilos y pruebas</title>
+    <link href="https://example.com/natacion-adaptada/index.html#estilos"/>
+    <id>https://example.com/natacion-adaptada/index.html#estilos</id>
+    <updated>2026-12-04T08:45:00+01:00</updated>
+    <summary>Libre, espalda, mariposa, braza y estilos individual, con sus códigos S, SB y SM.</summary>
+  </entry>
+
+  <entry>
+    <title>Clasificación deportiva: las clases</title>
+    <link href="https://example.com/natacion-adaptada/index.html#clases"/>
+    <id>https://example.com/natacion-adaptada/index.html#clases</id>
+    <updated>2026-12-04T08:45:00+01:00</updated>
+    <summary>Clases para discapacidad física (S1 a S10), visual (S11 a S13) e intelectual (S14).</summary>
+  </entry>
+
+  <entry>
+    <title>Una prueba, paso a paso</title>
+    <link href="https://example.com/natacion-adaptada/index.html#prueba"/>
+    <id>https://example.com/natacion-adaptada/index.html#prueba</id>
+    <updated>2026-12-04T08:45:00+01:00</updated>
+    <summary>Llamada, salida, nado y llegada, además de las adaptaciones que ayudan.</summary>
+  </entry>
+
+  <entry>
+    <title>Organismos y federaciones</title>
+    <link href="https://example.com/natacion-adaptada/index.html#organizacion"/>
+    <id>https://example.com/natacion-adaptada/index.html#organizacion</id>
+    <updated>2026-12-04T08:45:00+01:00</updated>
+    <summary>World Para Swimming, Comité Paralímpico Español y Real Federación Española de Natación.</summary>
+  </entry>
+
+  <entry>
+    <title>Cómo empezar</title>
+    <link href="https://example.com/natacion-adaptada/index.html#empezar"/>
+    <id>https://example.com/natacion-adaptada/index.html#empezar</id>
+    <updated>2026-12-04T08:45:00+01:00</updated>
+    <summary>Encontrar un club, solicitar la clasificación y competir.</summary>
+  </entry>
+
+  <entry>
+    <title>Glosario</title>
+    <link href="https://example.com/natacion-adaptada/index.html#glosario"/>
+    <id>https://example.com/natacion-adaptada/index.html#glosario</id>
+    <updated>2026-12-04T08:45:00+01:00</updated>
+    <summary>Palabras clave: clase deportiva, medallero, ranking, récord del mundo y tapper.</summary>
+  </entry>
+</feed>

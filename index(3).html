@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<!--
+  PÁGINA WEB: NATACIÓN ADAPTADA
+  Proyecto práctico de HTML y CSS (explicado para principiantes)
+
+  Dónde está cada criterio de evaluación:
+  a) Lenguajes de marcas: este archivo es HTML5 (<!DOCTYPE html>) y se enlaza a un CSS.
+  b) Estructura del documento: <html>, <head>, <body>, <header>, <nav>, <main>, <section>, <footer>.
+  c) Etiquetas y atributos: títulos, párrafos, listas, tablas, enlaces, imagen (href, src, alt, class, id, lang).
+  f) Herramientas: creado con un editor de texto y probado en el navegador.
+  g) y h) Hojas de estilo: todo el diseño está en el archivo styles.css, enlazado en el <head>.
+-->
+<html lang="es"> <!-- lang="es": la página está en español -->
+<head>
+  <!-- El <head> guarda información que NO se ve en la página -->
+  <meta charset="utf-8"> <!-- Para que se vean bien las tildes y la ñ -->
+  <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Para que se vea bien en el móvil -->
+  <title>Natación adaptada: el agua es de todos</title> <!-- Texto de la pestaña del navegador -->
+  <meta name="description" content="Qué es la natación adaptada, sus estilos, clases deportivas, organización y cómo empezar a practicarla.">
+  <link rel="stylesheet" href="css/styles(1).css"> <!-- Aquí se conecta el archivo de diseño (CSS) -->
+
+</head>
+
+<body>
+  
+  <!-- El <body> guarda TODO lo que se ve en la página -->
+
+  <!-- ========== CABECERA ========== -->
+  <header class="cabecera" id="inicio-pagina">
+    <div class="contenedor">
+      <p class="logo">Natación<span>Adaptada</span></p>
+
+      <!-- Menú: cada enlace lleva a una sección usando su id (#) -->
+      <nav aria-label="Menú principal">
+        <a href="#que-es">Qué es</a>
+        <a href="#estilos">Estilos</a>
+        <a href="#clases">Clases</a>
+        <a href="#prueba">Una prueba</a>
+        <a href="#organizacion">Organización</a>
+        <a href="#empezar">Empezar</a>
+        <a href="#glosario">Glosario</a>
+      </nav>
+    </div>
+  </header>
+  
+
+  <main class="contenedor">
+
+    <!-- ========== PORTADA ========== -->
+    <section class="portada">
+      <p class="etiqueta">Deporte para todas las personas</p>
+      <h1>Natación adaptada: el agua es de todos</h1> <!-- h1 = título principal (solo uno por página) -->
+      <p class="lead">La natación adaptada permite que personas con discapacidad física, visual o intelectual entrenen y compitan en igualdad de condiciones. Aquí encontrarás lo básico para entenderla.</p>
+      <a class="boton" href="#que-es">Empezar a leer</a>
+    </section>
+
+    <!-- ========== QUÉ ES ========== -->
+    <section id="que-es">
+      <p class="etiqueta">Lo básico</p>
+      <h2>¿Qué es la natación adaptada?</h2> <!-- h2 = título de sección -->
+      <div class="columnas">
+        <div>
+          <p>Es la natación que se adapta a las capacidades de cada persona. Se practica como <strong>ocio</strong>, como <strong>terapia</strong> o como <strong>deporte de competición</strong>, incluidos los <em>Juegos Paralímpicos</em>.</p>
+          <p>Su nivel más alto es la <strong>natación paralímpica</strong>, que organiza la federación internacional <strong>World Para Swimming</strong>. En ella participan personas con discapacidad física, visual e intelectual.</p>
+          <h3>Beneficios</h3>
+          <ul> <!-- ul = lista con viñetas; li = cada elemento -->
+            <li>Mejora la <strong>fuerza</strong> y la <strong>resistencia</strong>.</li>
+            <li>El agua <strong>sostiene el cuerpo</strong> y reduce el impacto sobre las articulaciones.</li>
+            <li>Favorece la <strong>autonomía</strong> y la confianza en uno mismo.</li>
+            <li>Es un deporte para <strong>compartir</strong> en club y en familia.</li>
+          </ul>
+        </div>
+        <!-- img = imagen. src = archivo, alt = descripción para quien no puede verla -->
+        <figure>
+          <img src="https://images.unsplash.com/photo-1576610616656-d3aa5d1f4534?auto=format&amp;fit=crop&amp;w=800&amp;q=80"
+               alt="Piscina de competición con las calles preparadas (imagen ilustrativa)"
+               width="800" height="533" loading="lazy">
+          <figcaption>Una piscina de competición con sus calles. Imagen ilustrativa.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ========== ESTILOS Y PRUEBAS ========== -->
+    <section id="estilos">
+      <p class="etiqueta">Cómo se nada</p>
+      <h2>Estilos y pruebas</h2>
+      <p>Se nadan los mismos cuatro estilos que en la natación convencional, y una prueba que los combina todos: los <strong>estilos individuales</strong>. Cada estilo tiene una letra que lo identifica.</p>
+
+      <!-- Tabla: table > tr (fila) > th (cabecera) o td (celda) -->
+      <div class="tabla-envoltorio">
+        <table>
+          <caption>Estilos de natación y su código en las clases deportivas</caption>
+          <thead>
+            <tr><th scope="col">Estilo</th><th scope="col">Código</th><th scope="col">Ejemplo de prueba</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Libre</th><td>S</td><td>50 m libre</td></tr>
+            <tr><th scope="row">Espalda</th><td>S</td><td>100 m espalda</td></tr>
+            <tr><th scope="row">Mariposa</th><td>S</td><td>50 m mariposa</td></tr>
+            <tr><th scope="row">Braza</th><td>SB</td><td>100 m braza</td></tr>
+            <tr><th scope="row">Estilos individual</th><td>SM</td><td>200 m estilos</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="nota">Además de las pruebas individuales, hay relevos. Las distancias disponibles dependen de la competición y de la clase.</p>
+    </section>
+
+    <!-- ========== CLASES DEPORTIVAS ========== -->
+    <section id="clases">
+      <p class="etiqueta">Competir en igualdad</p>
+      <h2>Clasificación deportiva: las clases</h2>
+      <p>Cada nadador compite en una <strong>clase</strong> según cómo su discapacidad afecta a la natación. Así se compara a personas con un nivel de limitación parecido. El número indica la clase: dentro de cada grupo, un <strong>número menor</strong> suele implicar <strong>mayor limitación</strong> de la actividad.</p>
+
+      <div class="rejilla">
+        <article class="tarjeta">
+          <h3>Discapacidad física</h3>
+          <p class="clase-codigo">S1 – S10</p>
+          <p>Incluye, por ejemplo, limitaciones de movilidad, de fuerza o diferencias en las extremidades.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Discapacidad visual</h3>
+          <p class="clase-codigo">S11 – S13</p>
+          <p>Para personas ciegas o con baja visión.</p>
+        </article>
+        <article class="tarjeta">
+          <h3>Discapacidad intelectual</h3>
+          <p class="clase-codigo">S14</p>
+          <p>Para personas con discapacidad intelectual.</p>
+        </article>
+      </div>
+
+      <div class="aviso">
+        <strong>Cómo leer una prueba:</strong> «50 m mariposa <span class="chip">S6</span>» significa 50 metros de mariposa para la clase física S6. Con SB sería braza y con SM, estilos individual.
+      </div>
+    </section>
+
+    <!-- ========== UNA PRUEBA PASO A PASO ========== -->
+    <section id="prueba">
+      <p class="etiqueta">En la piscina</p>
+      <h2>Una prueba, paso a paso</h2>
+      <!-- ol = lista numerada -->
+      <ol class="pasos">
+        <li><strong>Llamada:</strong> los nadadores se presentan en la zona de salida con su calle asignada.</li>
+        <li><strong>Salida:</strong> según la clase, se sale desde el poyete, sentado en el borde o desde dentro del agua.</li>
+        <li><strong>Nado:</strong> cada persona nada el estilo y la distancia de su prueba respetando las reglas.</li>
+        <li><strong>Llegada:</strong> se toca la pared y se registra el tiempo con la placa de cronometraje.</li>
+      </ol>
+
+      <h3>Adaptaciones que ayudan</h3>
+      <ul>
+        <li>Las personas con discapacidad visual pueden contar con un <strong>«tapper»</strong>: una persona que les avisa con un toque cuando se acerca la pared.</li>
+        <li>Las reglas permiten salidas y viradas adaptadas según la clase de cada nadador.</li>
+      </ul>
+    </section>
+
+    <!-- ========== ORGANIZACIÓN ========== -->
+    <section id="organizacion">
+      <p class="etiqueta">Quién organiza el deporte</p>
+      <h2>Organismos y federaciones</h2>
+      <div class="rejilla">
+        <article class="tarjeta destacada">
+          <span class="nivel">Internacional</span>
+          <h3>World Para Swimming</h3>
+          <p>Federación internacional de natación paralímpica, bajo el Comité Paralímpico Internacional. Publica reglas, clasificación, rankings y resultados.</p>
+          <!-- a = enlace. href = dirección. target="_blank" lo abre en otra pestaña -->
+          <a href="https://www.paralympic.org/swimming" target="_blank" rel="noopener noreferrer">Web oficial</a>
+        </article>
+        <article class="tarjeta">
+          <span class="nivel">España</span>
+          <h3>Comité Paralímpico Español</h3>
+          <p>Representa al deporte paralímpico español y coordina la participación en los Juegos Paralímpicos.</p>
+          <a href="https://www.paralimpicos.es" target="_blank" rel="noopener noreferrer">Web del CPE</a>
+        </article>
+        <article class="tarjeta">
+          <span class="nivel">España</span>
+          <h3>Real Federación Española de Natación</h3>
+          <p>Organiza la natación en España. En su web puedes consultar calendario y normativa.</p>
+          <a href="https://www.rfen.es" target="_blank" rel="noopener noreferrer">Web de la RFEN</a>
+        </article>
+      </div>
+      <p class="nota">World Para Swimming indica que este deporte se practica en cerca de 100 países. Los próximos Juegos Paralímpicos serán en <strong>Los Ángeles, en agosto de 2028</strong>.</p>
+    </section>
+
+    <!-- ========== CÓMO EMPEZAR ========== -->
+    <section id="empezar">
+      <p class="etiqueta">¿Quieres probar?</p>
+      <h2>Cómo empezar</h2>
+      <ol class="pasos">
+        <li><strong>Encuentra un club.</strong> Pregunta en tu federación autonómica o en tu comité paralímpico por clubes con programas de natación adaptada.</li>
+        <li><strong>Solicita la clasificación.</strong> Para competir oficialmente hace falta una clase deportiva; tu federación te explicará cómo solicitarla.</li>
+        <li><strong>Compite y mide tus marcas.</strong> Empieza en competiciones locales y compara tus tiempos con los de tu clase en el ranking oficial.</li>
+      </ol>
+    </section>
+    
+
+    <!-- ========== GLOSARIO ========== -->
+    <section id="glosario">
+      <p class="etiqueta">Palabras clave</p>
+      <h2>Glosario</h2>
+      <!-- dl = lista de definiciones; dt = término; dd = significado -->
+      <dl class="glosario">
+        <div><dt>Clase deportiva</dt><dd>Grupo en el que compiten nadadores con un nivel de limitación parecido, para que la competición sea justa.</dd></div>
+        <div><dt>S, SB y SM</dt><dd>Letras que indican el tipo de prueba: S (libre, espalda y mariposa), SB (braza) y SM (estilos individual).</dd></div>
+        <div><dt>Medallero</dt><dd>Recuento de medallas de un campeonato concreto.</dd></div>
+        <div><dt>Ranking</dt><dd>Lista de las mejores marcas por prueba, sexo y clase.</dd></div>
+        <div><dt>Récord del mundo</dt><dd>La mejor marca homologada de una prueba y clase.</dd></div>
+        <div><dt>Tapper</dt><dd>Persona que avisa con un toque a un nadador con discapacidad visual de que se acerca la pared.</dd></div>
+      </dl>
+    </section>
+
+  </main>
+
+  <!-- ========== PIE DE PÁGINA ========== -->
+  <footer class="pie">
+    <div class="contenedor">
+      <p><strong>Natación adaptada</strong> · Proyecto de clase · Sitio no oficial</p>
+      <p>Información basada en las webs oficiales de World Para Swimming y del Comité Paralímpico Internacional.</p>
+      <p><a href="#inicio-pagina">Volver arriba ↑</a></p>
+        <link rel="stylesheet" href="sindicacion/atom.xml">
+  <link rel="stylesheet" href="sindicacion/rss.xml">
+    </div>
+  </footer>
+
+</body>
+</html>
