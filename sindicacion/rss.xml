@@ -1,71 +1,71 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!--
   CANAL RSS 2.0 de la web "Natación adaptada"
-  Cambia https://example.com/natacion-adaptada/ por la dirección real de tu web.
+  Web: https://gaalalaliesma-ops.github.io/miporfolio/
 -->
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel> <!-- channel = datos generales del canal -->
     <title>Natación adaptada: el agua es de todos</title>
-    <link>https://example.com/natacion-adaptada/</link>
+    <link>https://gaalalaliesma-ops.github.io/miporfolio/</link>
     <description>Qué es la natación adaptada, sus estilos, clases deportivas, organización y cómo empezar a practicarla.</description>
     <language>es-es</language>
     <lastBuildDate>Fri, 04 Dec 2026 08:45:00 +0100</lastBuildDate>
     <!-- Dirección del propio canal (recomendado) -->
-    <atom:link href="https://example.com/natacion-adaptada/rss.xml" rel="self" type="application/rss+xml"/>
+    <atom:link href="https://gaalalaliesma-ops.github.io/miporfolio/sindicacion/rss.xml" rel="self" type="application/rss+xml"/>
 
     <!-- Cada item es una noticia o apartado -->
     <item>
       <title>¿Qué es la natación adaptada?</title>
-      <link>https://example.com/natacion-adaptada/index.html#que-es</link>
-      <guid isPermaLink="true">https://example.com/natacion-adaptada/index.html#que-es</guid> <!-- guid = identificador único -->
+      <link>https://gaalalaliesma-ops.github.io/miporfolio/index.html#que-es</link>
+      <guid isPermaLink="true">https://gaalalaliesma-ops.github.io/miporfolio/index.html#que-es</guid> <!-- guid = identificador único -->
       <pubDate>Fri, 04 Dec 2026 08:45:00 +0100</pubDate>
       <description>La natación que se adapta a cada persona: ocio, terapia o competición, y sus beneficios.</description>
     </item>
 
     <item>
       <title>Estilos y pruebas</title>
-      <link>https://example.com/natacion-adaptada/index.html#estilos</link>
-      <guid isPermaLink="true">https://example.com/natacion-adaptada/index.html#estilos</guid>
+      <link>https://gaalalaliesma-ops.github.io/miporfolio/index.html#estilos</link>
+      <guid isPermaLink="true">https://gaalalaliesma-ops.github.io/miporfolio/index.html#estilos</guid>
       <pubDate>Fri, 04 Dec 2026 08:45:00 +0100</pubDate>
       <description>Libre, espalda, mariposa, braza y estilos individual, con sus códigos S, SB y SM.</description>
     </item>
 
     <item>
       <title>Clasificación deportiva: las clases</title>
-      <link>https://example.com/natacion-adaptada/index.html#clases</link>
-      <guid isPermaLink="true">https://example.com/natacion-adaptada/index.html#clases</guid>
+      <link>https://gaalalaliesma-ops.github.io/miporfolio/index.html#clases</link>
+      <guid isPermaLink="true">https://gaalalaliesma-ops.github.io/miporfolio/index.html#clases</guid>
       <pubDate>Fri, 04 Dec 2026 08:45:00 +0100</pubDate>
       <description>Clases para discapacidad física (S1 a S10), visual (S11 a S13) e intelectual (S14).</description>
     </item>
 
     <item>
       <title>Una prueba, paso a paso</title>
-      <link>https://example.com/natacion-adaptada/index.html#prueba</link>
-      <guid isPermaLink="true">https://example.com/natacion-adaptada/index.html#prueba</guid>
+      <link>https://gaalalaliesma-ops.github.io/miporfolio/index.html#prueba</link>
+      <guid isPermaLink="true">https://gaalalaliesma-ops.github.io/miporfolio/index.html#prueba</guid>
       <pubDate>Fri, 04 Dec 2026 08:45:00 +0100</pubDate>
       <description>Llamada, salida, nado y llegada, además de las adaptaciones que ayudan.</description>
     </item>
 
     <item>
       <title>Organismos y federaciones</title>
-      <link>https://example.com/natacion-adaptada/index.html#organizacion</link>
-      <guid isPermaLink="true">https://example.com/natacion-adaptada/index.html#organizacion</guid>
+      <link>https://gaalalaliesma-ops.github.io/miporfolio/index.html#organizacion</link>
+      <guid isPermaLink="true">https://gaalalaliesma-ops.github.io/miporfolio/index.html#organizacion</guid>
       <pubDate>Fri, 04 Dec 2026 08:45:00 +0100</pubDate>
       <description>World Para Swimming, Comité Paralímpico Español y Real Federación Española de Natación.</description>
     </item>
 
     <item>
       <title>Cómo empezar</title>
-      <link>https://example.com/natacion-adaptada/index.html#empezar</link>
-      <guid isPermaLink="true">https://example.com/natacion-adaptada/index.html#empezar</guid>
+      <link>https://gaalalaliesma-ops.github.io/miporfolio/index.html#empezar</link>
+      <guid isPermaLink="true">https://gaalalaliesma-ops.github.io/miporfolio/index.html#empezar</guid>
       <pubDate>Fri, 04 Dec 2026 08:45:00 +0100</pubDate>
       <description>Encontrar un club, solicitar la clasificación y competir.</description>
     </item>
 
     <item>
       <title>Glosario</title>
-      <link>https://example.com/natacion-adaptada/index.html#glosario</link>
-      <guid isPermaLink="true">https://example.com/natacion-adaptada/index.html#glosario</guid>
+      <link>https://gaalalaliesma-ops.github.io/miporfolio/index.html#glosario</link>
+      <guid isPermaLink="true">https://gaalalaliesma-ops.github.io/miporfolio/index.html#glosario</guid>
       <pubDate>Fri, 04 Dec 2026 08:45:00 +0100</pubDate>
       <description>Palabras clave: clase deportiva, medallero, ranking, récord del mundo y tapper.</description>
     </item>
