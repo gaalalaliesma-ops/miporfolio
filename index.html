@@ -17,7 +17,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1"> <!-- Para que se vea bien en el móvil -->
   <title>Natación adaptada: el agua es de todos</title> <!-- Texto de la pestaña del navegador -->
   <meta name="description" content="Qué es la natación adaptada, sus estilos, clases deportivas, organización y cómo empezar a practicarla.">
-  <link rel="stylesheet" href="css/styles.css"> <!-- Aquí se conecta el archivo de diseño (CSS) -->
+  <link rel="stylesheet" href="styles.css" id="hoja-estilo"> <!-- Aquí se conecta el archivo de diseño (CSS) -->
   <!-- Canales de noticias: el navegador o el lector RSS los detecta aquí -->
   <link rel="alternate" type="application/rss+xml" title="Natación adaptada (RSS)" href="sindicacion/rss.xml">
   <link rel="alternate" type="application/atom+xml" title="Natación adaptada (Atom)" href="sindicacion/atom.xml">
@@ -41,6 +41,9 @@
         <a href="#empezar">Empezar</a>
         <a href="#glosario">Glosario</a>
       </nav>
+
+      <!-- Botón para cambiar entre el estilo claro y el oscuro -->
+      <button type="button" class="boton-estilo" id="cambiar-estilo">Estilo oscuro</button>
     </div>
   </header>
 
@@ -220,6 +223,28 @@
       <p><a href="#inicio-pagina">Volver arriba ↑</a></p>
     </div>
   </footer>
+
+  <!-- JavaScript: cambia de archivo CSS al pulsar el botón -->
+  <script>
+    const boton = document.getElementById('cambiar-estilo');
+
+    const hoja = document.getElementById('hoja-estilo');
+    let oscuro = false;
+
+    function ponerEstilo(valor) {
+      oscuro = valor;
+      hoja.setAttribute('href', oscuro ? 'styles-oscuro.css' : 'styles.css');  // cambia de archivo CSS
+      boton.textContent = oscuro ? 'Estilo claro' : 'Estilo oscuro';
+    }
+
+    // Recupera el estilo elegido la última vez
+    try { ponerEstilo(localStorage.getItem('estilo') === 'oscuro'); } catch (e) {}
+
+    boton.addEventListener('click', function () {
+      ponerEstilo(!oscuro);
+      try { localStorage.setItem('estilo', oscuro ? 'oscuro' : 'claro'); } catch (e) {}
+    });
+  </script>
 
 </body>
 </html>

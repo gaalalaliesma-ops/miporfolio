@@ -1,5 +1,5 @@
 /* ==========================================================
-   NATACIÓN ADAPTADA — hoja de estilos (CSS)
+   NATACIÓN ADAPTADA — ESTILO OSCURO (CSS)
    Este archivo da el diseño a index.html.
    Cada bloque lleva un comentario para que entiendas qué hace.
    ========================================================== */
@@ -8,13 +8,13 @@
    Se escriben con dos guiones. Si cambias un color aquí,
    cambia en toda la página. */
 :root {
-  --fondo: #eaf4f2;        /* fondo de la página */
-  --tarjeta: #ffffff;      /* fondo de las cajas */
-  --texto: #0d2a2e;        /* color del texto */
-  --texto-suave: #3d5a5e;  /* texto secundario */
-  --borde: #cfe3e0;        /* líneas finas */
-  --principal: #0b5f63;    /* verde azulado: color de marca */
-  --oscuro: #073f43;       /* versión más oscura */
+  --fondo: #0f1719;        /* fondo de la página */
+  --tarjeta: #1a2629;      /* fondo de las cajas */
+  --texto: #e8f3f3;        /* color del texto */
+  --texto-suave: #b5cacc;  /* texto secundario */
+  --borde: #2f4447;        /* líneas finas */
+  --principal: #6fd8d2;    /* verde azulado: color de marca */
+  --oscuro: #05292c;       /* versión más oscura */
   --acento: #ff8a3d;       /* naranja: llama la atención */
 }
 
@@ -115,6 +115,13 @@ section { margin-top: 4rem; }
 }
 .boton:hover { filter: brightness(1.08); }
 
+/* Botones de RSS y Atom: blancos, para distinguirlos del principal */
+.boton-canal {
+  background: #fff;
+  color: var(--oscuro);
+  margin-left: .5rem;
+}
+
 /* ---------- 5. TEXTO Y CAJAS ---------- */
 .nota { color: var(--texto-suave); font-size: .95rem; }
 
@@ -129,7 +136,7 @@ li { margin-bottom: .4rem; }
 
 /* Cuadro de aviso con borde de color a la izquierda */
 .aviso {
-  background: #fff6ec;
+  background: #2d2218;
   border-left: 6px solid var(--acento);
   border-radius: 8px;
   padding: 1rem 1.25rem;
@@ -137,7 +144,7 @@ li { margin-bottom: .4rem; }
 }
 .chip {
   background: var(--principal);
-  color: #fff;
+  color: #05292c;
   padding: .05rem .5rem;
   border-radius: 6px;
   font-weight: 700;
@@ -192,7 +199,7 @@ table { width: 100%; border-collapse: collapse; min-width: 420px; }
 caption { caption-side: bottom; text-align: left; padding: .7rem 1rem; font-size: .85rem; color: var(--texto-suave); }
 th, td { padding: .75rem 1rem; text-align: left; border-bottom: 1px solid var(--borde); }
 thead th { background: var(--oscuro); color: #fff; }
-tbody tr:nth-child(even) { background: #f4faf9; }   /* filas alternas */
+tbody tr:nth-child(even) { background: #213135; }   /* filas alternas */
 
 /* ---------- 8. LISTAS NUMERADAS (PASOS) ---------- */
 .pasos { list-style: none; padding: 0; counter-reset: paso; display: grid; gap: .8rem; }
@@ -261,4 +268,25 @@ tbody tr:nth-child(even) { background: #f4faf9; }   /* filas alternas */
 @media print {
   .cabecera { display: none; }
   body { background: #fff; color: #000; }
+}
+/* Botón para cambiar de estilo */
+.boton-estilo {
+  background: var(--acento);
+  color: #2b1300;
+  border: 0;
+  border-radius: 999px;
+  padding: .4rem .9rem;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.cabecera .contenedor { flex-wrap: wrap; }   /* si no cabe, baja de línea */
+.cabecera nav a { padding: .4rem .5rem; }    /* menú algo más junto para que quepa el botón */
+
+@media (max-width: 760px) {
+  html { scroll-padding-top: 7rem; }
+  .cabecera .contenedor { position: relative; }
+  .boton-estilo { position: absolute; top: .7rem; right: 0; }  /* arriba a la derecha */
 }

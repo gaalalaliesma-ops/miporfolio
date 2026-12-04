@@ -269,3 +269,24 @@ tbody tr:nth-child(even) { background: #f4faf9; }   /* filas alternas */
   .cabecera { display: none; }
   body { background: #fff; color: #000; }
 }
+/* Botón para cambiar de estilo */
+.boton-estilo {
+  background: var(--acento);
+  color: #2b1300;
+  border: 0;
+  border-radius: 999px;
+  padding: .4rem .9rem;
+  font: inherit;
+  font-size: .9rem;
+  font-weight: 700;
+  white-space: nowrap;
+  cursor: pointer;
+}
+.cabecera .contenedor { flex-wrap: wrap; }   /* si no cabe, baja de línea */
+.cabecera nav a { padding: .4rem .5rem; }    /* menú algo más junto para que quepa el botón */
+
+@media (max-width: 760px) {
+  html { scroll-padding-top: 7rem; }
+  .cabecera .contenedor { position: relative; }
+  .boton-estilo { position: absolute; top: .7rem; right: 0; }  /* arriba a la derecha */
+}
